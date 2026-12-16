@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ENIAC Deploy Trackeer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="tag">Club ENIAC · ENSA Safi</p>
+      <h1>Web Deployment: From Localhost to the World</h1>
+      <p class="sub">Cochez chaque étape de votre déploiement.</p>
+      <p class="env">Hébergé surr : <strong id="host"></strong> · Version <strong id="version"></strong></p>
+    </header>
+
+    <section class="progress">
+      <div class="bar"><div id="bar-fill"></div></div>
+      <p id="progress-text">0 / 0 étapes</p>
+    </section>
+
+    <ul id="steps"></ul>
+
+    <footer>
+      <button id="reset">Réinitialiser</button>
+      <button id="theme">Mode sombre</button>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
